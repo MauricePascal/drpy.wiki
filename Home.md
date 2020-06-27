@@ -1,0 +1,4 @@
+# Welcome to the DiscordRobotsAPI-Python Wiki
+And yeah, welcome to this wiki. Here you'll see all these commands and stuff with a cool explanation!
+
+Lets gettin' started!
