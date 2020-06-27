@@ -5,7 +5,7 @@ So, first of all, its important to know, where and when to getting started.
 To use DiscordRobotsAPI in Python, we first need to import DiscordRobots and initialize the object.
 
 ```py
-from discordrobotsapi.discordrobotsapi import DiscordRobots
+from discordrobotsapi.drpy import DiscordRobots
 
 TOKEN = "The Bot Token that your Bot currently has"
 
