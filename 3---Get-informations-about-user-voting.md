@@ -17,4 +17,4 @@ This will return a boolean dependend on the vote state.
 Throws an exception if the user id is invalid.
 
 
-Please notice, there are ratelimits! You can find more informations about ratelimits here.
+Please notice, there are ratelimits! You can find more informations about ratelimits [here](https://github.com/MauricePascal/drApi#ratelimits).
