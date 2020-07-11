@@ -18,3 +18,6 @@ Throws an exception if the user id is invalid.
 
 
 Please notice, there are ratelimits! You can find more informations about ratelimits [here](https://github.com/MauricePascal/drApi#ratelimits).
+
+
+Let's get over to the next wiki entry, [here](https://github.com/MauricePascal/drpy/wiki/4---Updating-bot-stats-to-api)!
