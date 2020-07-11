@@ -18,6 +18,8 @@ After that, DiscordRobots will try to connect to the API so always make sure to 
 
 Now you have your api initialized and be able to use all of the cool DiscordRobot functions :D
 
+## Logging
+
 So, there's a cool logging update at V0.4.3+ that allow you to pass some optional keywords in the constructor of DiscordRobots():
 ```py
 logging_format='%(asctime)s - %(process)d: %(message)s' # This is the format of your logging (default recommended)
